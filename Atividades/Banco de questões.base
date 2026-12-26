@@ -1,0 +1,55 @@
+filters:
+  and:
+    - file.inFolder("Atividades/Questões")
+    - file.ext == "md"
+formulas:
+  numero: file.name.split(" · ")[0]
+  questao: file.asLink(file.name.split(" · ").slice(1).join(" · "))
+  lista: if(lista.toString().contains("|"), lista.toString().split("|")[1].split("]]")[0], lista.toString().split("[[")[1].split("]]")[0])
+properties:
+  note.resolvida:
+    displayName: Feita
+  formula.numero:
+    displayName: Nº
+  formula.questao:
+    displayName: Questão
+  formula.lista:
+    displayName: Lista
+views:
+  - type: table
+    name: Não resolvidas
+    filters:
+      and:
+        - resolvida != true
+    groupBy:
+      property: formula.lista
+      direction: ASC
+    order:
+      - resolvida
+      - formula.numero
+      - formula.questao
+    sort:
+      - property: file.name
+        direction: ASC
+    columnSize:
+      note.resolvida: 80
+      formula.numero: 80
+      formula.questao: 600
+  - type: table
+    name: Todas
+    groupBy:
+      property: formula.lista
+      direction: ASC
+    order:
+      - resolvida
+      - formula.numero
+      - formula.questao
+    sort:
+      - property: file.name
+        direction: ASC
+    summaries:
+      resolvida: Checked
+    columnSize:
+      note.resolvida: 80
+      formula.numero: 80
+      formula.questao: 600

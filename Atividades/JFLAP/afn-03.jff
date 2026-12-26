@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<structure>
+  <type>fa</type>
+  <automaton>
+    <state id="0" name="q_0">
+      <x>80</x>
+      <y>132</y>
+      <initial/>
+    </state>
+    <state id="1" name="q_a">
+      <x>220</x>
+      <y>80</y>
+    </state>
+    <state id="2" name="q_b">
+      <x>220</x>
+      <y>183</y>
+    </state>
+    <state id="3" name="q_f">
+      <x>360</x>
+      <y>132</y>
+      <final/>
+    </state>
+    <transition>
+      <from>0</from>
+      <to>0</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>0</from>
+      <to>1</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>0</from>
+      <to>0</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>0</from>
+      <to>2</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>3</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>3</to>
+      <read>a</read>
+    </transition>
+  </automaton>
+</structure>

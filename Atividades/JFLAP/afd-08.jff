@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<structure>
+  <type>fa</type>
+  <automaton>
+    <state id="0" name="0">
+      <x>80</x>
+      <y>80</y>
+      <initial/>
+
+    </state>
+    <state id="1" name="a">
+      <x>80</x>
+      <y>356</y>
+
+
+    </state>
+    <state id="2" name="aa">
+      <x>704</x>
+      <y>356</y>
+
+
+    </state>
+    <state id="3" name="b">
+      <x>392</x>
+      <y>80</y>
+
+
+    </state>
+    <state id="4" name="f">
+      <x>704</x>
+      <y>80</y>
+
+      <final/>
+    </state>
+    <state id="5" name="d">
+      <x>392</x>
+      <y>356</y>
+
+
+    </state>
+    <transition>
+      <from>0</from>
+      <to>1</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>0</from>
+      <to>3</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>2</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>1</from>
+      <to>5</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>4</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>2</from>
+      <to>5</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>5</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>3</from>
+      <to>4</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>4</from>
+      <to>4</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>4</from>
+      <to>4</to>
+      <read>b</read>
+    </transition>
+    <transition>
+      <from>5</from>
+      <to>5</to>
+      <read>a</read>
+    </transition>
+    <transition>
+      <from>5</from>
+      <to>5</to>
+      <read>b</read>
+    </transition>
+  </automaton>
+</structure>

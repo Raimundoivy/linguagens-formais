@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 786 424" width="786" height="424" role="img" aria-label="AP de aⁿbⁿ ou bⁿaⁿ">
+<title>AP de aⁿbⁿ ou bⁿaⁿ</title>
+<desc>Autômato com pilha. Estado inicial q0; finais q0, q6. Transições (lê, desempilha ; empilha): q0 → q1: λ, λ ; $; q1 → q2: a, λ ; X; q2 → q2: a, λ ; X; q2 → q3: b, X ; λ; q3 → q3: b, X ; λ; q3 → q6: λ, $ ; λ; q1 → q4: b, λ ; X; q4 → q4: b, λ ; X; q4 → q5: a, X ; λ; q5 → q5: a, X ; λ; q5 → q6: λ, $ ; λ.</desc>
+<style>
+text{font-family:'Iosevka Nerd Font Mono','Iosevka NFM',Iosevka,ui-monospace,monospace}
+:root{--tinta:#471a27;--cinza:#814b58;--cinza-claro:#ecd9dd;--filete:#b27f8b;--grade:#c994a0;--acento:#af3d5d;--acento-claro:#f1d3db;--acento-cheio:#af3d5d;--sobre-cheio:#fef0f3;--foco:#a25c14;--foco-claro:#edd5cb;--papel:#fdcad5;--preto:#471a27;--fundo:#fef0f3}
+@media (prefers-color-scheme: dark){:root{--tinta:#fce7ea;--cinza:#deabb5;--cinza-claro:#41232a;--filete:#8d525c;--grade:#8a4f5a;--acento:#fa89a5;--acento-claro:#4a212a;--acento-cheio:#67323e;--sobre-cheio:#fd8ca7;--foco:#f49752;--foco-claro:#4d261e;--papel:#4c1d28;--preto:#120305;--fundo:#280d13}}
+.ft{fill:var(--tinta)}
+.fc{fill:var(--cinza)}
+.ff{fill:var(--filete)}
+.fa{fill:var(--acento)}
+.fr{fill:var(--acento-cheio)}
+.fl{fill:var(--acento-claro)}
+.fo{fill:var(--foco)}
+.fq{fill:var(--foco-claro)}
+.fp{fill:var(--papel)}
+.fn{fill:var(--preto)}
+.fw{fill:var(--sobre-cheio)}
+.st{stroke:var(--cinza)}
+.sc{stroke:var(--filete)}
+.sf{stroke:var(--grade)}
+.sa{stroke:var(--acento)}
+.so{stroke:var(--foco)}
+.sb{stroke:var(--fundo)}
+.fn{stroke:var(--cinza)}
+text:not(.fw){stroke:var(--fundo);stroke-width:2px;stroke-linejoin:round;paint-order:stroke fill}
+</style>
+
+<g transform="translate(70,90)">
+<line style="stroke:var(--cinza)" x1="22" y1="120" x2="142.6" y2="120" stroke-width="1.4"/>
+<polygon style="fill:var(--cinza)" points="148,120 139,124.5 139,115.5"/>
+<text x="85" y="112" font-size="15" text-anchor="middle" class="ft">λ, λ ; $</text>
+<line style="stroke:var(--cinza)" x1="187.97" y1="107.31" x2="317.62" y2="15.8" stroke-width="1.4"/>
+<polygon style="fill:var(--cinza)" points="322.03,12.69 317.27,21.55 312.08,14.2"/>
+<text x="250.39" y="53.46" font-size="15" text-anchor="end" class="ft">a, λ ; X</text>
+<path style="stroke:var(--cinza)" d="M326.36,-17.16 C310,-66 370,-66 353.64,-17.16" fill="none" stroke-width="1.4"/>
+<polygon style="fill:var(--cinza)" points="353.64,-17.16 352.23,-27.12 360.77,-24.26"/>
+<text x="340" y="-61" font-size="15" text-anchor="middle" class="ft">a, λ ; X</text>
+<line style="stroke:var(--cinza)" x1="362" y1="0" x2="482.6" y2="0" stroke-width="1.4"/>
+<polygon style="fill:var(--cinza)" points="488,0 479,4.5 479,-4.5"/>
+<text x="425" y="-8" font-size="15" text-anchor="middle" class="ft">b, X ; λ</text>
+<path style="stroke:var(--cinza)" d="M496.36,-17.16 C480,-66 540,-66 523.64,-17.16" fill="none" stroke-width="1.4"/>
+<polygon style="fill:var(--cinza)" points="523.64,-17.16 522.23,-27.12 530.77,-24.26"/>
+<text x="510" y="-61" font-size="15" text-anchor="middle" class="ft">b, X ; λ</text>
+<line style="stroke:var(--cinza)" x1="527.97" y1="12.69" x2="657.62" y2="104.2" stroke-width="1.4"/>
+<polygon style="fill:var(--cinza)" points="662.03,107.31 652.08,105.8 657.27,98.45"/>
+<text x="599.61" y="53.46" font-size="15" text-anchor="start" class="ft">λ, $ ; λ</text>
+<line style="stroke:var(--cinza)" x1="187.97" y1="132.69" x2="317.62" y2="224.2" stroke-width="1.4"/>
+<polygon style="fill:var(--cinza)" points="322.03,227.31 312.08,225.8 317.27,218.45"/>
+<text x="250.39" y="198.54" font-size="15" text-anchor="end" class="ft">b, λ ; X</text>
+<path style="stroke:var(--cinza)" d="M326.36,257.16 C310,306 370,306 353.64,257.16" fill="none" stroke-width="1.4"/>
+<polygon style="fill:var(--cinza)" points="353.64,257.16 360.77,264.26 352.23,267.12"/>
+<text x="340" y="316" font-size="15" text-anchor="middle" class="ft">b, λ ; X</text>
+<line style="stroke:var(--cinza)" x1="362" y1="240" x2="482.6" y2="240" stroke-width="1.4"/>
+<polygon style="fill:var(--cinza)" points="488,240 479,244.5 479,235.5"/>
+<text x="425" y="263" font-size="15" text-anchor="middle" class="ft">a, X ; λ</text>
+<path style="stroke:var(--cinza)" d="M496.36,257.16 C480,306 540,306 523.64,257.16" fill="none" stroke-width="1.4"/>
+<polygon style="fill:var(--cinza)" points="523.64,257.16 530.77,264.26 522.23,267.12"/>
+<text x="510" y="316" font-size="15" text-anchor="middle" class="ft">a, X ; λ</text>
+<line style="stroke:var(--cinza)" x1="527.97" y1="227.31" x2="657.62" y2="135.8" stroke-width="1.4"/>
+<polygon style="fill:var(--cinza)" points="662.03,132.69 657.27,141.55 652.08,134.2"/>
+<text x="599.61" y="198.54" font-size="15" text-anchor="start" class="ft">λ, $ ; λ</text>
+<line style="stroke:var(--cinza)" x1="-56" y1="120" x2="-27.4" y2="120" stroke-width="1.4"/>
+<polygon style="fill:var(--cinza)" points="-22,120 -31,124.5 -31,115.5"/>
+<circle style="fill:var(--papel);stroke:var(--cinza)" cx="0" cy="120" r="22" stroke-width="1.6"/>
+<circle style="stroke:var(--cinza)" cx="0" cy="120" r="17.5" fill="none" stroke-width="1.3"/>
+<text x="-1" y="125" font-size="16" text-anchor="middle" class="ft">q<tspan dy="4" font-size="11.5">0</tspan></text>
+<circle style="fill:var(--papel);stroke:var(--cinza)" cx="170" cy="120" r="22" stroke-width="1.6"/>
+<text x="169" y="125" font-size="16" text-anchor="middle" class="ft">q<tspan dy="4" font-size="11.5">1</tspan></text>
+<circle style="fill:var(--papel);stroke:var(--cinza)" cx="340" cy="0" r="22" stroke-width="1.6"/>
+<text x="339" y="5" font-size="16" text-anchor="middle" class="ft">q<tspan dy="4" font-size="11.5">2</tspan></text>
+<circle style="fill:var(--papel);stroke:var(--cinza)" cx="510" cy="0" r="22" stroke-width="1.6"/>
+<text x="509" y="5" font-size="16" text-anchor="middle" class="ft">q<tspan dy="4" font-size="11.5">3</tspan></text>
+<circle style="fill:var(--papel);stroke:var(--cinza)" cx="340" cy="240" r="22" stroke-width="1.6"/>
+<text x="339" y="245" font-size="16" text-anchor="middle" class="ft">q<tspan dy="4" font-size="11.5">4</tspan></text>
+<circle style="fill:var(--papel);stroke:var(--cinza)" cx="510" cy="240" r="22" stroke-width="1.6"/>
+<text x="509" y="245" font-size="16" text-anchor="middle" class="ft">q<tspan dy="4" font-size="11.5">5</tspan></text>
+<circle style="fill:var(--papel);stroke:var(--cinza)" cx="680" cy="120" r="22" stroke-width="1.6"/>
+<circle style="stroke:var(--cinza)" cx="680" cy="120" r="17.5" fill="none" stroke-width="1.3"/>
+<text x="679" y="125" font-size="16" text-anchor="middle" class="ft">q<tspan dy="4" font-size="11.5">6</tspan></text></g>
+</svg>
